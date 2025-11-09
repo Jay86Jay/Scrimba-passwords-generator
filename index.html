@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <h1 class="whiteText">Generate a <br><span class="greenText">random password</span></h1>
+        <h3 class="secondTitle">Never use an insecure password again.</h3>
+        <div class="secondTitle" style="margin-top: 50px;">
+            <label for="numbers">Numbers</label>
+            <input type="checkbox" name="numbers" id="checkNumber" checked>
+        </div>
+        <div class="secondTitle" style="margin-top: 10px;">
+            <label for="special">Symbols</label>
+            <input type="checkbox" name="special" id="checkSpecial" checked>
+        </div>
+        <br>
+        <br>
+        <p class="secondTitle">Set password length!</p>
+        <input id="passwordLength" style="width: 50px;" type="text" value="15">
+        <br>
+        <button id="generateBtn" onclick="randomTotal1(), randomTotal2()">Generate passwords</button>
+        <hr>
+        <div>
+            <div class="rectangle"><p id="firstCode-El" onclick="copyFirst()" ></p></div>
+            <div class="rectangle"><p id="secondCode-El" onclick="copySecond()"></p></div>
+        </div>
+        <!-- testFace -->
+        <!-- <input type="text" placeholder="Giv total characters" name="total character"> -->
+        
+        <!-- javascript -->
+        <script src="index.js"></script>
+    </body>
+</html>

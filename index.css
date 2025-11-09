@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    background: #1F2937;
+    padding: 50px;
+}
+
+.whiteText {
+    font-family: Karla;
+    font-weight: 800;
+    font-style: ExtraBold;
+    color: white;
+}
+
+.greenText {
+    font-family: Karla;
+    font-weight: 800;
+    font-style: ExtraBold;
+    color: #10B981;
+}
+
+.secondTitle{
+    margin-top: -10px;
+    font-family: Inter;
+    font-weight: 400;
+    color: #D5D4D8;
+}
+
+#generateBtn{
+    background-color: #10B981;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: Inter;
+    font-weight: 500;
+}
+
+hr{
+    border: 1px solid #2F3E53;
+}
+
+.rectangle{
+    width: 200px;
+    height: 50px;
+    margin-left: 0px;
+    margin-right: 20px;
+    background-color: #2F3E53;
+    float: left;
+    border-radius: 6px;
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    text-align: center;
+    color: #55F991;
+}
+
+.lengthInput{
+    float: left;
+    font-family: Karla;
+    font-weight: 800;
+    font-style: ExtraBold;
+    color: white;
+}
+
+
